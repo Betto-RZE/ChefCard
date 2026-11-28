@@ -20,6 +20,8 @@ export interface Recipe {
   cookbookSlug: string;
   title: string;
   description: string;
+  imageUrl: string;
+  tag?: string;
   prepMinutes: number;
   cookMinutes: number;
   defaultServings: number;
@@ -36,6 +38,9 @@ export interface Cookbook {
   themeColor: string;
   accentBg: string;
   emoji: string;
+  idealFor?: string;
+  timeRange?: string;
+  highlights?: string[];
 }
 
 export interface CardMapping {
